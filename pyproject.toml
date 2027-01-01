@@ -1,0 +1,11 @@
+[project]
+name = "voxapro"
+version = "1.0.0"
+description = "VoxaPro messagerie et assistance IA"
+dependencies = ["flet==1.2.3", "google-genai"]
+
+[tool.flet]
+org = "cd.voxapro"
+product = "VoxaPro"
+company = "VoxaPro"
+copyright = "Copyright (C) 2027 VoxaPro"
